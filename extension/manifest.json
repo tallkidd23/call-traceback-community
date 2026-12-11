@@ -1,0 +1,13 @@
+{
+  "manifest_version": 3,
+  "name": "Call Traceback Filler",
+  "version": "0.1.0",
+  "description": "Fills the National Do Not Call List complaint form from your Community Call Traceback log. Nothing leaves your browser.",
+  "permissions": ["storage", "activeTab"],
+  "action": { "default_popup": "popup.html", "default_title": "Call Traceback Filler" },
+  "content_scripts": [
+    { "matches": ["https://tallkidd23.github.io/call-traceback-community/*"], "js": ["sync.js"] },
+    { "matches": ["https://lnnte-dncl.gc.ca/*", "https://www.lnnte-dncl.gc.ca/*"], "js": ["fill.js"], "all_frames": true }
+  ],
+  "browser_specific_settings": { "gecko": { "id": "call-traceback@community.invalid" } }
+}
