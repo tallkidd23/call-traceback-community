@@ -35,6 +35,11 @@
 
 - Complaints per 1,000 lines, median days to trace, share of complaints reaching a named originator, and fines collected.
 
+## 9. Standard complaint format
+
+- Every carrier must accept unwanted-call complaints in one standard, machine-readable format, and publish an intake point for it, so consumers and community tools can file without retyping the same details into each company's own form.
+- Carriers must also accept a complaint made by the CRTC's Do Not Call List intake on the consumer's behalf, so one filing reaches both the regulator and the carrier.
+
 ## Note
 
 - This is a citizen-drafted proposal, not legal advice. Facts on current rules should be checked against CRTC 2026-52 before submission.
